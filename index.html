@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LicketySplit — Split bills with friends, privately</title>
+  <meta name="description" content="LicketySplit is an end-to-end encrypted bill splitter for iPhone and Android. Your groups live in your own Google Drive — no LicketySplit accounts and no LicketySplit servers.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site">
+    <a class="brand" href="./">LicketySplit</a>
+    <nav>
+      <a href="./" aria-current="page">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Split bills with friends.<br>Keep your data yours.</h1>
+      <p class="lede">LicketySplit is a bill-splitting app for iPhone, iPad and Android. Track shared expenses, see who owes whom, and settle up. Every group is end-to-end encrypted and stored in your own Google Drive. There are no LicketySplit accounts and no LicketySplit servers.</p>
+      <div class="badges">
+        <span class="badge">App Store — coming soon</span>
+        <span class="badge">Google Play — coming soon</span>
+      </div>
+    </section>
+
+    <section class="cards" aria-label="Features">
+      <div class="card"><h3>Groups &amp; friends</h3><p>Add friends by QR code, share link, Google email, or by tapping phones. Balances roll up across every group.</p></div>
+      <div class="card"><h3>Flexible splits</h3><p>Split equally, by amount, percentage or shares, or itemize a receipt with tax and tip shared out proportionally.</p></div>
+      <div class="card"><h3>Any currency</h3><p>Each expense keeps its own currency, with exchange rates saved so everyone's balances match.</p></div>
+      <div class="card"><h3>On-device receipt scanning</h3><p>Receipts are read on your phone. The images never go to a LicketySplit server, because there isn't one.</p></div>
+      <div class="card"><h3>Insights &amp; budgets</h3><p>Monthly charts, categories, search, CSV export and budget warnings.</p></div>
+      <div class="card"><h3>Settle up fast</h3><p>One tap to settle, with shortcuts to the payment apps you already use.</p></div>
+    </section>
+
+    <h2>How LicketySplit uses Google Drive</h2>
+    <p>You sign in with Google, and LicketySplit stores your data in a <strong>SplitBill</strong> folder in your own Google Drive. That's why the app asks for Google Drive access:</p>
+    <ul>
+      <li>Each group is a single encrypted <code>.splitbill</code> file. When you add a friend to a group, LicketySplit shares that file with their Google account so their app can read and update it.</li>
+      <li>When a friend adds you to their group, LicketySplit opens the group file they shared with you. Opening files that other people own is why the app needs full Drive access rather than access to only the files it created itself.</li>
+      <li>LicketySplit only looks for and opens LicketySplit files. It doesn't read, list, change or delete any of your other Drive files.</li>
+      <li>Everything is encrypted on your phone before it's uploaded, so Google and LicketySplit's developer only ever handle ciphertext.</li>
+    </ul>
+    <div class="callout">
+      <p><strong>Your data, your control.</strong> You can remove LicketySplit's access at any time from your <a href="https://myaccount.google.com/connections">Google Account</a>. To delete your data, delete the SplitBill folder in Google Drive. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+    </div>
+
+    <h2>Contact</h2>
+    <p>Questions, support or privacy requests: <a href="mailto:{{CONTACT_EMAIL}}">{{CONTACT_EMAIL}}</a></p>
+  </main>
+
+  <footer class="site">
+    <p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="mailto:{{CONTACT_EMAIL}}">Contact</a></p>
+    <p>© 2026 {{DEVELOPER_NAME}}. Google Drive is a trademark of Google LLC.</p>
+  </footer>
+</body>
+</html>
